@@ -1,0 +1,19 @@
+# Build and obj folders
+**/bin/
+**/obj/
+
+# Visual Studio files
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider/Resharper/VS Code
+.idea/
+.vscode/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+Desktop.ini
